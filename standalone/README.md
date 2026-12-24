@@ -6,7 +6,7 @@ Build a training cluster, collect Kubernetes metrics, find an NGINX 404 in Datad
 
 Use Terraform 1.5+, AWS CLI v2, kubectl, Helm and Bash or Zsh. You need EKS, EC2 and IAM permissions, a default VPC with public subnets in two or more availability zones and a Datadog API key.
 
-Defaults in variables.tf select ap-south-1 and pathnex-datadog. Override them in terraform.tfvars if needed. Use a unique lowercase cluster name per student. EKS chooses its default Kubernetes version. The managed group requests one c7i-flex.large Spot node with a 20 GiB encrypted gp3 root disk. The disk is deleted when the node terminates. EKS control plane charges continue while the cluster exists. The Kubernetes API allows public connections from all IPs and requires authentication. Narrow public_access_cidrs in eks.tf to your public IP range before applying if appropriate.
+Defaults in variables.tf select ap-southeast-2 and pathnex-datadog. Override them in terraform.tfvars if needed. Use a unique lowercase cluster name per student. EKS chooses its default Kubernetes version. The managed group requests one c7i-flex.large Spot node with a 20 GiB encrypted gp3 root disk. The disk is deleted when the node terminates. EKS control plane charges continue while the cluster exists. The Kubernetes API allows public connections from all IPs and requires authentication. Narrow public_access_cidrs in eks.tf to your public IP range before applying if appropriate.
 
 ```sh
 aws sts get-caller-identity

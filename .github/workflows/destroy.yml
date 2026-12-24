@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  AWS_REGION: ap-south-1
+  AWS_REGION: ap-southeast-2
   AWS_ROLE_ARN: ${{ vars.AWS_ROLE_ARN }}
   EKS_CLUSTER_NAME: pathnex-eks-datadog
 
