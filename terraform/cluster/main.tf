@@ -4,7 +4,8 @@ resource "aws_eks_cluster" "pathnex" {
   version  = "1.35"
 
   access_config {
-    authentication_mode = "API_AND_CONFIG_MAP"
+    authentication_mode                         = "API_AND_CONFIG_MAP"
+    bootstrap_cluster_creator_admin_permissions = false
   }
   upgrade_policy {
     support_type = "STANDARD"
